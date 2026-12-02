@@ -29,7 +29,7 @@ Every installer and APK published here is **cryptographically verified with SHA-
 
 | Product | What It Does | Supported Platforms | Latest Release | Product Page |
 | :--- | :--- | :--- | :--- | :--- |
-| **CastSprint Live** | Mobile gaming & IRL live streaming studio with Multi-RTMP/RTMPS/SRT, Pro Drag-Drop Overlay Editor, Broadcast Scenes, Dual Audio Mixer, `°C` Thermal Guard & Desktop Remote Control | iOS, iPadOS, Android Phone & Tablet, macOS Remote | [`live-v0.1.0`](https://github.com/CastSprint/releases/releases/tag/live-v0.1.0) | [Explore Live →](https://castsprint.tashanto.com/products/live) |
+| **CastSprint Live** | Mobile gaming & IRL live streaming studio with Multi-RTMP/RTMPS/SRT, Pro Drag-Drop Overlay Editor, Broadcast Scenes, Dual Audio Mixer, `°C` Thermal Guard & Desktop Remote Control | iOS, iPadOS, Android Phone & Tablet, macOS Remote | [`live-v0.2.18`](https://github.com/CastSprint/releases/releases/tag/live-v0.2.18) | [Explore Live →](https://castsprint.tashanto.com/products/live) |
 | **CastSprint Screen** | Sub-15ms USB & Wi-Fi mobile screen mirroring (1080p/4K 60 FPS) with direct audio capture and seamless OBS Studio integration | macOS, Windows, Linux, iOS, iPadOS, Android | [`screen-v0.3.3`](https://github.com/CastSprint/releases/releases/tag/screen-v0.3.3) | [Explore Screen →](https://castsprint.tashanto.com/products/screen) |
 | **CastSprint Camera** | Turn your iPhone, iPad, or Android into a crisp 4K 60 FPS virtual webcam with multi-lens (`0.5x/1x/2x`), manual exposure, color filters & USB/Wi-Fi support | macOS, Windows, Linux, iOS, iPadOS, Android | [`camera-v0.2.0`](https://github.com/CastSprint/releases/releases/tag/camera-v0.2.0) | [Explore Camera →](https://castsprint.tashanto.com/products/camera) |
 | **CastSprint Audio** | Studio audio mixer, per-app routing, 5-band parametric EQ, noise gate, compressor & phone-as-a-wireless-mic (~39 MB RAM, 0% idle CPU) | macOS, Windows, Linux, iOS, iPadOS, Android | [`audio-v0.1.0`](https://github.com/CastSprint/releases/releases/tag/audio-v0.1.0) | [Explore Audio →](https://castsprint.tashanto.com/products/audio) |
@@ -48,7 +48,7 @@ Every installer and APK published here is **cryptographically verified with SHA-
 - **Zero-Heat Gaming Performance:** Live **Celsius (`°C`) temperature monitor**, CPU %, Metal/MediaCodec GPU encoder status, RAM MB, **Turbo Zero-Heat Mode**, Adaptive Bitrate (ABR), and **Anti-Stream-Snipe Delay** (`0s / 15s / 30s / 60s`).
 - **Desktop Remote Control (LAN Wi-Fi):** Control scenes, audio faders, overlays, and live status from **CastSprint Live Remote** on macOS/Windows/Linux or any browser via QR Code & 6-digit Pair PIN.
 
-[Product Page](https://castsprint.tashanto.com/products/live) · [Download `live-v0.1.0`](https://github.com/CastSprint/releases/releases/tag/live-v0.1.0) · [Compare vs StreamChamp](https://castsprint.tashanto.com/compare/castsprint-live-vs-streamchamp) · [Compare vs PRISM & Streamlabs](https://castsprint.tashanto.com/compare/castsprint-live-vs-prism-streamlabs)
+[Product Page](https://castsprint.tashanto.com/products/live) · [Download `live-v0.2.18`](https://github.com/CastSprint/releases/releases/tag/live-v0.2.18) · [Compare vs StreamChamp](https://castsprint.tashanto.com/compare/castsprint-live-vs-streamchamp) · [Compare vs PRISM & Streamlabs](https://castsprint.tashanto.com/compare/castsprint-live-vs-prism-streamlabs)
 
 ---
 
