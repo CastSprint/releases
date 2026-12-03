@@ -1,0 +1,64 @@
+name: Publish CastSprint Live Android
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: Draft Live release tag
+        type: string
+        required: true
+      apk_sha256:
+        description: SHA-256 of the locally verified signed APK
+        type: string
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: castsprint-live-android-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RELEASE_TAG: ${{ inputs.release_tag }}
+      APK_SHA256: ${{ inputs.apk_sha256 }}
+      REPOSITORY: ${{ github.repository }}
+    steps:
+      - name: Verify the signed APK and publish its direct download
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$REPOSITORY" == "CastSprint/releases" ]]
+          [[ "$RELEASE_TAG" =~ ^live-v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          [[ "$APK_SHA256" =~ ^[a-f0-9]{64}$ ]]
+          version="${RELEASE_TAG#live-}"
+          apk="CastSprint-Live-Android-${version}.apk"
+          checksum="CastSprint-Live-Android-${version}.sha256"
+          temp="$(mktemp -d)"
+          metadata="$(gh release view "$RELEASE_TAG" -R "$REPOSITORY" --json assets,isDraft,isPrerelease)"
+          jq -e --arg apk "$apk" --arg checksum "$checksum" --arg digest "sha256:$APK_SHA256" '
+            (.isPrerelease == false) and
+            any(.assets[]; .name == $apk and .digest == $digest and .state == "uploaded") and
+            any(.assets[]; .name == $checksum and .state == "uploaded")
+          ' <<< "$metadata" >/dev/null
+          gh release download "$RELEASE_TAG" -R "$REPOSITORY" --pattern "$apk" --pattern "$checksum" --dir "$temp"
+          cd "$temp"
+          printf '%s  %s\n' "$APK_SHA256" "$apk" | sha256sum --check
+          printf '%s  %s\n' "$APK_SHA256" "$apk" | cmp - "$checksum"
+          build_tools="$(find "$ANDROID_HOME/build-tools" -name apksigner -type f -print | sort -V | tail -1)"
+          "$build_tools" verify "$apk"
+          "${build_tools%/*}/aapt" dump badging "$apk" > badging.txt
+          grep -F "package: name='com.shanto.castsprint.live'" badging.txt
+          grep -F "versionName='${version#v}'" badging.txt
+          if jq -e '.isDraft' <<< "$metadata" >/dev/null; then
+            gh release edit "$RELEASE_TAG" -R "$REPOSITORY" --draft=false --latest
+          fi
+          url="https://github.com/${REPOSITORY}/releases/download/${RELEASE_TAG}/${apk}"
+          curl --fail --silent --show-error --location --retry 4 --retry-all-errors "$url" --output public.apk
+          cmp "$apk" public.apk
+          printf '### CastSprint Live %s\n\n[Download verified Android APK](%s)\n' "$version" "$url" >> "$GITHUB_STEP_SUMMARY"
