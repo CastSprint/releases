@@ -16,6 +16,8 @@ Requires Windows 10 or 11 x64. Run the **Setup EXE** and follow the installer. W
 
 For Wi-Fi mirroring, allow the receiver through Windows Defender Firewall on the **Private** profile if Windows prompts. On an existing setup use **Windows Security → Firewall & network protection → Allow an app through firewall**. [Microsoft's firewall guide](https://support.microsoft.com/en-us/windows/security/firewall/risks-of-allowing-apps-through-windows-firewall)
 
+For Android USB, install **Android SDK Platform-Tools** and add its folder to your user `PATH`. Connect the unlocked phone with a data cable, approve USB debugging and run `adb devices`. When the phone appears as `device`, select **Android USB Gaming** in CastSprint. If Windows cannot see the phone, check the cable and the phone manufacturer's USB driver. [Platform-Tools](https://developer.android.com/tools/releases/platform-tools) · [Windows USB drivers](https://developer.android.com/studio/run/oem-usb)
+
 ## Linux receiver
 
 Use the x86-64 package. The preview binaries are built on Ubuntu 24.04, which is the tested packaging baseline.
