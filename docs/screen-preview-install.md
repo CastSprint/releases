@@ -12,7 +12,7 @@ Requires macOS 14 or later on Apple Silicon. Open the DMG, drag **CastSprint** t
 
 ## Windows receiver
 
-Requires Windows 10 or 11 x64. If the release includes a **Setup EXE**, run it and follow the installer. With the **ZIP**, extract the whole archive and run `castsprint_receiver.exe` from the extracted folder. These preview packages are awaiting Authenticode signing. A reputation warning or a managed-PC policy may affect startup.
+Requires Windows 10 or 11 x64. Run the **Setup EXE** and follow the installer. With the **ZIP**, extract the whole archive and run `castsprint_receiver.exe` from the extracted folder. These preview packages are awaiting Authenticode signing. A reputation warning or a managed-PC policy may affect startup.
 
 For Wi-Fi mirroring, allow the receiver through Windows Defender Firewall on the **Private** profile if Windows prompts. On an existing setup use **Windows Security → Firewall & network protection → Allow an app through firewall**. [Microsoft's firewall guide](https://support.microsoft.com/en-us/windows/security/firewall/risks-of-allowing-apps-through-windows-firewall)
 
