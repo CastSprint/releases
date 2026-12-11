@@ -1,6 +1,6 @@
-# Install CastSprint Screen v0.3.4 Preview
+# Install CastSprint Screen v0.3.5 Preview
 
-Get the assets and SHA-256 checksums from the [v0.3.4 Preview release](https://github.com/CastSprint/releases/releases/tag/screen-v0.3.4). Use the file for your operating system and architecture. [Verify your download](./verify-downloads.md) before opening it.
+Get the assets and SHA-256 checksums from the [v0.3.5 Preview release](https://github.com/CastSprint/releases/releases/tag/screen-v0.3.5). Use the file for your operating system and architecture. [Verify your download](./verify-downloads.md) before opening it.
 
 ## macOS receiver
 
@@ -25,21 +25,21 @@ Use the x86-64 package. The preview binaries are built on Ubuntu 24.04, which is
 With the **DEB**, open a terminal in the download directory and install the local file:
 
 ```sh
-sudo apt install ./CastSprint-Screen-v0.3.4-Linux-amd64.deb
+sudo apt install ./CastSprint-Screen-v0.3.5-Linux-amd64.deb
 ```
 
 Launch **CastSprint** from the app menu or run `castsprint_receiver_linux`. With the **TAR.GZ**, extract it and run:
 
 ```sh
-tar -xzf CastSprint-Screen-v0.3.4-Linux-x86_64.tar.gz
-./CastSprint-v0.3.4-Linux-x86_64/bin/castsprint_receiver_linux
+tar -xzf CastSprint-Screen-v0.3.5-Linux-x86_64.tar.gz
+./CastSprint-v0.3.5-Linux-x86_64/bin/castsprint_receiver_linux
 ```
 
 The DEB resolves its declared system-library dependencies through APT. On a minimal Ubuntu 24.04 system, the standalone archive can use `libasound2t64`, `libxkbcommon-x11-0` for X11, and a working Vulkan Mesa or vendor driver. Use the normal desktop user to run CastSprint. For Android USB, install Android Platform-Tools and make sure your desktop user can see the authorized device with `adb devices`.
 
 ## Android sender
 
-Requires Android 10 or later. Open the APK using your browser or file manager. If Android prompts, allow **Install unknown apps** for that app only. After installation, you can turn that allowance off again. This preview uses the same signing certificate as the official v0.3.3 APK. An existing copy installed from a different signing key may produce an Android package conflict. [Android app signing](https://developer.android.com/studio/publish/app-signing)
+Requires Android 10 or later. Open the APK using your browser or file manager. If Android prompts, allow **Install unknown apps** for that app only. After installation, you can turn that allowance off again. This preview uses the same signing certificate as the official v0.3.3 and v0.3.4 APKs. An existing copy installed from a different signing key may produce an Android package conflict. [Android app signing](https://developer.android.com/studio/publish/app-signing)
 
 - **Screen sharing** requires approval in Android's native prompt each time the system asks. Choose a single app or full-screen sharing based on what you want the receiver to see.
 - **Camera** is used to scan a pairing QR code. You can paste the receiver's pairing link instead.
@@ -49,7 +49,7 @@ Requires Android 10 or later. Open the APK using your browser or file manager. I
 
 ## iPhone and iPad sender
 
-A public **Screen v0.3.4 IPA** and a Screen TestFlight link are pending. For a signed development build on a registered device, install through Xcode with a team that can provision both the app and its Broadcast Extension in the same App Group. iOS or iPadOS 16 and later may require **Settings → Privacy & Security → Developer Mode** for a development install. [Apple's registered-device distribution guide](https://developer.apple.com/documentation/xcode/distributing-apps-to-your-development-devices) · [Developer Mode](https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device)
+A public **Screen v0.3.5 IPA** and a Screen TestFlight link are pending. For a signed development build on a registered device, install through Xcode with a team that can provision both the app and its Broadcast Extension in the same App Group. iOS or iPadOS 16 and later may require **Settings → Privacy & Security → Developer Mode** for a development install. [Apple's registered-device distribution guide](https://developer.apple.com/documentation/xcode/distributing-apps-to-your-development-devices) · [Developer Mode](https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device)
 
 On an installed iOS sender, allow **Local Network** for Wi-Fi pairing and **Camera** only if scanning the QR code. Select the desktop receiver and use **Launch Broadcast Picker → CastSprint Broadcast → Start Broadcast**. You can use iPhone/iPad USB directly on a supported Mac while the iOS companion distribution is pending.
 
