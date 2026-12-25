@@ -1,6 +1,6 @@
 # CastSprint Releases — Official App Downloads
 
-Find official GitHub release assets and release notes for **CastSprint Live**, **CastSprint Screen**, **CastSprint Camera**, **CastSprint Audio**, and **CastSprint Recorder**. Select the app and platform in the download center, or open a tagged release to see its exact filenames and available checksums.
+Find official GitHub release assets and release notes for **CastSprint Live**, **CastSprint Screen**, **CastSprint Camera**, **CastSprint Audio**, **CastSprint Avatar**, and **CastSprint Recorder**. Select the app and platform in the download center, or open a tagged release to see its exact filenames and available checksums.
 
 [Download center](https://castsprint.com/download) · [All GitHub releases](https://github.com/CastSprint/releases/releases) · [CastSprint product hub](https://github.com/CastSprint/castsprint) · [Compatibility](https://castsprint.com/compatibility)
 
@@ -10,13 +10,14 @@ The platform column describes assets attached to the linked tag. Check the downl
 
 | Product | What it does | Installer platforms on the linked tag | Official download |
 | --- | --- | --- | --- |
-| **CastSprint Live** | Mobile game streaming with scenes, overlays, and a game/mic mixer | Android APK, iOS/iPadOS IPA | [Download center](https://castsprint.com/download?product=live) · [Live v0.2.25](https://github.com/CastSprint/releases/releases/tag/live-v0.2.25) |
-| **CastSprint Screen** | Mirror a mobile device to a desktop for gameplay capture and OBS Studio | Android APK, macOS DMG, Windows ZIP and Setup EXE, Linux DEB and TAR.GZ | [Download center](https://castsprint.com/download?product=screen) · [Screen v0.3.5 Preview](https://github.com/CastSprint/releases/releases/tag/screen-v0.3.5) |
-| **CastSprint Camera** | Use a compatible phone as a virtual webcam or studio camera | Android APK and macOS DMG on the archived installer tag | [Download center](https://castsprint.com/download?product=camera) · [Archived Camera v0.2.0 installers](https://github.com/CastSprint/releases/releases/tag/camera-v0.2.0) |
-| **CastSprint Audio** | Mix and route audio for monitoring, streaming, and recording | Android APK, macOS DMG, Windows x64 installer, Linux x64 and ARM64 archives | [Download center](https://castsprint.com/download?product=audio) · [Audio v0.1.1](https://github.com/CastSprint/releases/releases/tag/audio-v0.1.1) |
-| **CastSprint Recorder** | Record desktop tutorials, review clips, and export trimmed MP4s | Public installer pending | [Development status](https://castsprint.com/products/recorder) · [Download availability](https://castsprint.com/download?product=recorder) |
+| **CastSprint Live** | Broadcast games or camera video | Android APK, iOS IPA, macOS Remote DMG | [Download center](https://castsprint.com/download?product=live) · [v0.2.30](https://github.com/CastSprint/releases/releases/tag/live-v0.2.30) |
+| **CastSprint Screen** | Mirror a phone to a desktop for OBS | Android APK, iOS IPA, macOS DMG, Windows ZIP and EXE, Linux DEB and TAR.GZ | [Download center](https://castsprint.com/download?product=screen) · [v0.3.7-preview](https://github.com/CastSprint/releases/releases/tag/screen-v0.3.7-preview) |
+| **CastSprint Camera** | Use a phone as a studio camera | Android APK, Windows ZIP, Linux TAR.GZ | [Download center](https://castsprint.com/download?product=camera) · [v0.2.1](https://github.com/CastSprint/releases/releases/tag/camera-v0.2.1) |
+| **CastSprint Audio** | Mix application audio and monitoring outputs | Android APK, macOS DMG, Windows EXE, Linux x64 and ARM64 archives | [Download center](https://castsprint.com/download?product=audio) · [v0.1.1](https://github.com/CastSprint/releases/releases/tag/audio-v0.1.1) |
+| **CastSprint Avatar** | Animate and record a character | Android APK, macOS arm64 ZIP, Windows x64 ZIP, Linux x64 TAR.GZ | [Download center](https://castsprint.com/download?product=avatar) · [v0.9.4](https://github.com/CastSprint/releases/releases/tag/avatar-v0.9.4) |
+| **CastSprint Recorder** | Capture and edit local tutorials | macOS 14+ Apple silicon ZIP and corresponding source archive | [Download center](https://castsprint.com/download?product=recorder) · [v0.1.0](https://github.com/CastSprint/releases/releases/tag/recorder-v0.1.0) |
 
-For **CastSprint Camera**, the [Android review tag](https://github.com/CastSprint/releases/releases/tag/live-android-0.2.24-review) contains demonstration videos. For **CastSprint Audio**, the v0.1.1 release includes v0.1.0 filenames for its Android and macOS assets. Match the filename and platform in the release assets.
+A tag can carry an earlier build for a particular platform. Check the filename and checksum before installation. The download center also lists the [Camera macOS archive](https://github.com/CastSprint/releases/releases/tag/camera-v0.2.0).
 
 ## Product highlights
 
@@ -24,7 +25,8 @@ For **CastSprint Camera**, the [Android review tag](https://github.com/CastSprin
 - **CastSprint Screen** offers supported USB and local Wi-Fi mirroring, device audio capture, and a desktop receiver for OBS. [Screen features](https://castsprint.com/products/screen)
 - **CastSprint Camera** offers lens and image controls, USB or local Wi-Fi pairing, and virtual webcam output on supported builds. Compatible hardware and settings can support up to 4K/60. [Camera features](https://castsprint.com/products/camera)
 - **CastSprint Audio** supports per-app routing, separate headphone and stream mixes, optional voice processing, and phone-microphone workflows on supported setups. [Audio features](https://castsprint.com/products/audio)
-- **CastSprint Recorder** offers desktop capture, a local recording library, and separate H.264 MP4 trim exports. The macOS development build supports optional audio, while Windows and Linux X11 have screen-only development backends. [Recorder features](https://castsprint.com/products/recorder)
+- **CastSprint Avatar** tracks facial expressions, supports scene changes and exports avatar-only video. [Avatar guide](https://castsprint.com/guide/avatar/overview)
+- **CastSprint Recorder** captures desktop video and optional facecam and audio, with local editing and MP4 or GIF export. [Recorder guide](https://castsprint.com/guide/recorder/overview)
 
 ## Install and verify
 
