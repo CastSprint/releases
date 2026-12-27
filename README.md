@@ -10,14 +10,14 @@ The platform column describes assets attached to the linked tag. Check the downl
 
 | Product | What it does | Installer platforms on the linked tag | Official download |
 | --- | --- | --- | --- |
-| **CastSprint Live** | Broadcast games or camera video | Android APK, iOS IPA, macOS Remote DMG | [Download center](https://castsprint.com/download?product=live) · [v0.2.30](https://github.com/CastSprint/releases/releases/tag/live-v0.2.30) |
+| **CastSprint Live** | Broadcast games or camera video | Android APK | [Download center](https://castsprint.com/download?product=live) · [v0.2.33](https://github.com/CastSprint/releases/releases/tag/live-v0.2.33) |
 | **CastSprint Screen** | Mirror a phone to a desktop for OBS | Android APK, iOS IPA, macOS DMG, Windows ZIP and EXE, Linux DEB and TAR.GZ | [Download center](https://castsprint.com/download?product=screen) · [v0.3.7-preview](https://github.com/CastSprint/releases/releases/tag/screen-v0.3.7-preview) |
-| **CastSprint Camera** | Use a phone as a studio camera | Android APK, Windows ZIP, Linux TAR.GZ | [Download center](https://castsprint.com/download?product=camera) · [v0.2.1](https://github.com/CastSprint/releases/releases/tag/camera-v0.2.1) |
-| **CastSprint Audio** | Mix application audio and monitoring outputs | Android APK, macOS DMG, Windows EXE, Linux x64 and ARM64 archives | [Download center](https://castsprint.com/download?product=audio) · [v0.1.1](https://github.com/CastSprint/releases/releases/tag/audio-v0.1.1) |
-| **CastSprint Avatar** | Animate and record a character | Android APK, macOS arm64 ZIP, Windows x64 ZIP, Linux x64 TAR.GZ | [Download center](https://castsprint.com/download?product=avatar) · [v0.9.4](https://github.com/CastSprint/releases/releases/tag/avatar-v0.9.4) |
-| **CastSprint Recorder** | Capture and edit local tutorials | macOS 14+ Apple silicon ZIP and corresponding source archive | [Download center](https://castsprint.com/download?product=recorder) · [v0.1.0](https://github.com/CastSprint/releases/releases/tag/recorder-v0.1.0) |
+| **CastSprint Camera** | Use a phone as a studio camera | Android APK, macOS arm64 ZIP, Windows ZIP | [Download center](https://castsprint.com/download?product=camera) · [v0.2.4](https://github.com/CastSprint/releases/releases/tag/camera-v0.2.4) |
+| **CastSprint Audio** | Mix application audio and monitoring outputs | Android APK, macOS arm64 ZIP, Windows EXE | [Download center](https://castsprint.com/download?product=audio) · [v0.1.2](https://github.com/CastSprint/releases/releases/tag/audio-v0.1.2) |
+| **CastSprint Avatar** | Animate and record a character | Android APK, macOS arm64 ZIP, Windows x64 ZIP, Linux x64 TAR.GZ | [Download center](https://castsprint.com/download?product=avatar) · [v0.9.5](https://github.com/CastSprint/releases/releases/tag/avatar-v0.9.5) |
+| **CastSprint Recorder** | Capture and edit local tutorials | macOS 14+ Apple silicon ZIP and corresponding source archive | [Download center](https://castsprint.com/download?product=recorder) · [v0.1.1](https://github.com/CastSprint/releases/releases/tag/recorder-v0.1.1) |
 
-A tag can carry an earlier build for a particular platform. Check the filename and checksum before installation. The download center also lists the [Camera macOS archive](https://github.com/CastSprint/releases/releases/tag/camera-v0.2.0).
+A tag can carry an earlier build for a particular platform. Check the filename and checksum before installation. The download center retains earlier Linux builds for [Camera](https://github.com/CastSprint/releases/releases/tag/camera-v0.2.1) and [Audio](https://github.com/CastSprint/releases/releases/tag/audio-v0.1.1).
 
 ## Product highlights
 
